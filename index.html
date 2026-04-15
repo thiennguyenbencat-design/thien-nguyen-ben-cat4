@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thiện Nguyện Bến Cát</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(rgba(255,230,240,0.9), rgba(255,255,255,0.95)),
+    url("https://images.unsplash.com/photo-1527061011665-3652c757a4d4?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #ff4d94, #ff99cc, #ffcce6);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+header h1 {
+    font-size: 45px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* ánh sáng */
+header::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 100%;
+    left: -100%;
+    top: 0;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent);
+    animation: shine 6s infinite;
+}
+
+@keyframes shine {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* hoa */
+header::after {
+    content: "🌸 🌸 🌸";
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+/* CARD */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.92);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMG */
+img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+}
+
+.gallery img {
+    height: 160px;
+    object-fit: cover;
+}
+
+/* BUTTON */
+a {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #ff66a3;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: #ff4d94;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* TUYẾT */
+.snow {
+    position: fixed;
+    top: -10px;
+    color: white;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to { transform: translateY(100vh); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💖 Thiện Nguyện Bến Cát</h1>
+    <p>Cho đi không cần nhận lại - Chỉ mong cuộc đời này bớt đi những mảnh đời bất hạnh ❤️</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>🌸 Câu chuyện đầy cảm xúc</h2>
+<p>Ngoài kia vẫn còn rất nhiều con người đang phải sống trong thiếu thốn...</p>
+<p>Có những em nhỏ chưa từng được uống một hộp sữa trọn vẹn...</p>
+<p>Nhìn những hoàn cảnh đó, chúng tôi không thể làm ngơ...</p><p>Chúng tôi không giàu có, nhưng chúng tôi có một thứ quý giá hơn — đó là tấm lòng.</p>
+<p>Mỗi bộ quần áo 0 đồng, mỗi hộp sữa trao đi đều mang theo yêu thương ❤️</p>
+</div>
+
+<div class="card">
+<h2>🎁 Hoạt động chính</h2>
+<p>👕 Quần áo 0 đồng</p>
+<img src="1.jpg">
+<p>🥛 Bánh & sữa 0 đồng</p>
+<img src="2.jpg">
+<p>🙏 Hỗ trợ hoàn cảnh khó khăn</p>
+<img src="3.jpg">
+</div>
+
+<div class="card">
+<h2>💖 Lời kêu gọi</h2>
+<p>
+Có những lúc mình dừng lại một chút giữa cuộc sống vội vã...
+Ngoài kia vẫn còn rất nhiều mảnh đời cần được quan tâm.
+
+Một em nhỏ thiếu đi một bữa ăn đủ đầy.
+Một cụ già mang theo cả một đời vất vả.
+
+Một chiếc áo, một hộp sữa...
+có thể là điều nhỏ với bạn,
+nhưng là cả một niềm hy vọng với họ.
+
+Nếu còn có thể cho đi, xin đừng ngần ngại ❤️
+</p>
+</div>
+
+<div class="card">
+<h2>🌟 Người sáng lập</h2>
+<p><b>Nguyễn Đức Thịnh</b> — người mang trong mình trái tim đầy yêu thương ❤️</p>
+<p>Không phải là một người giàu có, nhưng luôn cố gắng giúp đỡ người khác bằng tất cả tấm lòng.</p>
+<p>👉 Đây không chỉ là thiện nguyện, mà là cả một tấm lòng ❤️</p>
+</div>
+
+<div class="card">
+<h2>💳 Ủng hộ</h2>
+<p>Ngân hàng: Vietinbank</p>
+<p>STK: 101873433339</p>
+<p>STK: THIENNGUYENBENCAT</p>
+<p>Chủ TK: NGUYEN DUC THINH</p>
+</div>
+
+<div class="card">
+<h2>📘 Facebook</h2>
+<a href="https://www.facebook.com/share/1DXMV3M2Hk/?mibextid=wwXIfr">👉 Xem tại đây</a>
+</div>
+
+<div class="card">
+<h2>📸 Hình ảnh hoạt động</h2>
+<div class="gallery">
+<img src="4.jpg">
+<img src="5.jpg">
+<img src="6.jpg">
+<img src="7.jpg">
+<img src="8.jpg">
+<img src="9.jpg">
+<img src="10.jpg">
+<img src="11.jpg">
+<img src="12.jpg">
+<img src="13.jpg">
+</div>
+</div>
+
+</div>
+
+<footer>
+<p>© Thiện Nguyện Bến Cát ❤️</p>
+</footer>
+
+<script>
+for (let i = 0; i < 40; i++) {
+    let snow = document.createElement("div");
+    snow.className = "snow";
+    snow.innerHTML = "❄";
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.animationDuration = (Math.random() * 5 + 5) + "s";
+    snow.style.fontSize = (Math.random() * 10 + 10) + "px";
+    document.body.appendChild(snow);
+}
+</script>
+
+</body>
+</html>
